@@ -12,8 +12,7 @@ public class Question {
          * 문자 a의 unicode : 97
          * */
         char ch = 'a';
-        int uni = ch;
-        System.out.println("문자 a의 unicode : " + uni);
+        System.out.println("문자 a의 unicode : " + (int) ch);
 
 
         /* Application02
