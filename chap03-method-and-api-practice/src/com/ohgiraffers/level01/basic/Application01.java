@@ -7,10 +7,10 @@ public class Application01 {
         Calculator calculator = new Calculator();
 
         calculator.checkMethod();
-        calculator.sumTwoNumber(10, 20);
-        calculator.minusTwoNumber(10, 5);
-        calculator.multiTwoNumber(10, 5);
-        calculator.divideTwoNumber(10, 5);
+        System.out.println("10과 20의 합 : " + calculator.sumTwoNumber(10, 20));
+        System.out.println("10과 5의 차 : " + calculator.minusTwoNumber(10, 5));
+        System.out.println("10과 5의 곱 : " + calculator.multiTwoNumber(10, 5));
+        System.out.println("10과 5의 나눈 후 몫 : " + calculator.divideTwoNumber(10, 5));
 
     }
 
