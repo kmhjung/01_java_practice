@@ -27,9 +27,8 @@ public class Calculator {
                 if (input2 == 0) {
                     System.out.println("0으로 나눌 수 없습니다.");
                     return;
-                } else {
-                    result = input1 / input2; break;
                 }
+                result = input1 / input2; break;
             default:
                 System.out.println("지원하지 않는 연산입니다.");
                 return;
